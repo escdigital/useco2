@@ -1,0 +1,58 @@
+[
+  {
+    "id": "mamanguape-pb",
+    "nome": "Mamanguape",
+    "uf": "PB",
+    "bioma": "mata_atlantica",
+    "populacao": { "valor": 44599, "ano": 2022, "status": "confirmado", "fonte": "IBGE, Censo Demográfico 2022" },
+    "area_km2": { "valor": 337.434, "ano": 2024, "status": "confirmado", "fonte": "IBGE Cidades" },
+    "pib_per_capita": { "valor": 24368.26, "ano": 2023, "status": "confirmado", "fonte": "IBGE, Produto Interno Bruto dos Municípios 2023" }
+  },
+  {
+    "id": "rio-tinto-pb",
+    "nome": "Rio Tinto",
+    "uf": "PB",
+    "bioma": "mata_atlantica",
+    "populacao": { "valor": 24581, "ano": 2022, "status": "confirmado", "fonte": "IBGE, Censo Demográfico 2022" },
+    "area_km2": { "valor": 465.24, "ano": 2022, "status": "confirmado", "fonte": "IBGE Cidades" },
+    "pib_per_capita": { "valor": null, "ano": null, "status": "pendente de fonte oficial", "fonte": null }
+  },
+  {
+    "id": "abreu-e-lima-pe",
+    "nome": "Abreu e Lima",
+    "uf": "PE",
+    "bioma": "mata_atlantica",
+    "populacao": { "valor": 98462, "ano": 2022, "status": "confirmado", "fonte": "IBGE, Censo Demográfico 2022" },
+    "area_km2": { "valor": 126.384, "ano": 2022, "status": "confirmado", "fonte": "IBGE Cidades" },
+    "pib_per_capita": { "valor": null, "ano": null, "status": "pendente de fonte oficial", "fonte": null }
+  },
+  {
+    "id": "paulista-pe",
+    "nome": "Paulista",
+    "uf": "PE",
+    "bioma": "mata_atlantica",
+    "populacao": { "valor": 342167, "ano": 2022, "status": "confirmado", "fonte": "IBGE, Censo Demográfico 2022" },
+    "area_km2": { "valor": 96.932, "ano": 2022, "status": "confirmado", "fonte": "IBGE Cidades" },
+    "pib_per_capita": { "valor": 20454.96, "ano": 2023, "status": "confirmado", "fonte": "IBGE, Produto Interno Bruto dos Municípios 2023" }
+  },
+  {
+    "id": "serra-es",
+    "nome": "Serra",
+    "uf": "ES",
+    "bioma": "mata_atlantica",
+    "populacao": { "valor": 520653, "ano": 2022, "status": "confirmado", "fonte": "IBGE, Censo Demográfico 2022" },
+    "area_km2": { "valor": 547.631, "ano": 2022, "status": "confirmado", "fonte": "IBGE Cidades" },
+    "pib_per_capita": { "valor": 72311.41, "ano": 2023, "status": "confirmado", "fonte": "IBGE, Produto Interno Bruto dos Municípios 2023" },
+    "observacao": "Caso-controle fora do corredor PE/PB, usado para verificar que a metodologia não depende de particularidades do semiárido nordestino."
+  },
+  {
+    "id": "patos-pb",
+    "nome": "Patos",
+    "uf": "PB",
+    "bioma": "caatinga",
+    "populacao": { "valor": 103199, "ano": 2022, "status": "confirmado", "fonte": "IBGE, Censo Demográfico 2022" },
+    "area_km2": { "valor": 472.892, "ano": 2022, "status": "confirmado", "fonte": "IBGE Cidades" },
+    "pib_per_capita": { "valor": 24768.23, "ano": 2023, "status": "confirmado", "fonte": "IBGE, Produto Interno Bruto dos Municípios 2023" },
+    "observacao": "Maior cidade do Sertão paraibano, inserida no bioma Caatinga (que cobre ~92% do território da Paraíba). Incluído como caso de referência para o argumento central do projeto: a capacidade de sequestro da Caatinga hoje não é contabilizada nem comparada à pegada de carbono."
+  }
+]

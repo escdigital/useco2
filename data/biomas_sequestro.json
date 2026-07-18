@@ -1,0 +1,54 @@
+{
+  "caatinga": {
+    "nome": "Caatinga",
+    "descricao": "Bioma exclusivamente brasileiro, predominante no semiárido nordestino. Estudos recentes apontam eficiência de sequestro comparável ou superior a florestas úmidas, mesmo em déficit hídrico.",
+    "cenarios": {
+      "conservador": {
+        "valor_tco2_ha_ano": 1.5,
+        "descricao": "Caatinga hiperxerófila (áreas mais secas)",
+        "fonte": "Compilação de literatura científica (Centro Sabiá / ESG Insights, 2024)"
+      },
+      "medio": {
+        "valor_tco2_ha_ano": 5,
+        "descricao": "Caatinga hipoxerófila (áreas mais úmidas)",
+        "fonte": "Compilação de literatura científica (Centro Sabiá / ESG Insights, 2024)"
+      },
+      "fluxo_ecossistemico_referencia": {
+        "valor_tco2_ha_ano": 19.1,
+        "descricao": "Convertido de 5,2 t de carbono/ha/ano (fator 3,67) observado por torres de fluxo (eddy covariance) ao longo de ~10 anos",
+        "fonte": "Rede OndaCBC / Embrapa (2024)",
+        "status": "estimado - metodologia de fluxo líquido de ecossistema, não diretamente comparável aos cenários de estoque de biomassa acima; exibido apenas como referência complementar"
+      }
+    },
+    "eficiencia_uso_carbono": {
+      "valor": 0.45,
+      "descricao": "De cada 100 t de CO2 absorvidas, a Caatinga retém em média 45 t - maior eficiência de uso do carbono entre as florestas do mundo já estudadas",
+      "fonte": "OndaCBC / Embrapa (2024)"
+    }
+  },
+  "mata_atlantica": {
+    "nome": "Mata Atlântica",
+    "descricao": "Bioma da faixa litorânea onde estão os municípios-piloto de PB, PE e ES do projeto. Altamente fragmentado; a maior parte da cobertura remanescente é vegetação secundária em regeneração.",
+    "cenarios": {
+      "conservador": {
+        "valor_tco2_ha_ano": 4,
+        "descricao": "Biomassa aérea, floresta secundária em estágio inicial de regeneração",
+        "fonte": "Compilação de literatura científica (CCARBON/USP, FAPESP, 2023-2024)"
+      },
+      "medio": {
+        "valor_tco2_ha_ano": 9.9,
+        "descricao": "Convertido de ~2,7 t de carbono/ha/ano (fator 3,67) em floresta secundária",
+        "fonte": "Portal Embrapa (2023)"
+      },
+      "otimista": {
+        "valor_tco2_ha_ano": 11,
+        "descricao": "Biomassa aérea, cenários de maior produtividade / estágio mais avançado de regeneração",
+        "fonte": "Compilação de literatura científica"
+      }
+    }
+  },
+  "_metodologia": {
+    "nota": "Os valores acima divergem entre si porque vêm de estudos com métodos diferentes (estoque de biomassa vs. fluxo líquido de ecossistema) e estágios sucessionais distintos. Isso é esperado e é reportado deliberadamente como faixa, não como número único, seguindo o protocolo 'prova antes do crédito': nenhuma estimativa aqui constitui inventário oficial, certificação ou base para geração de crédito de carbono.",
+    "conversao_carbono_para_co2": 3.67
+  }
+}
