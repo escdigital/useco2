@@ -3,11 +3,13 @@ import AvisoLegal from "./components/AvisoLegal";
 import PegadaCalculadora from "./components/PegadaCalculadora";
 import SequestroCalculadora from "./components/SequestroCalculadora";
 import ComparadorMunicipios from "./components/ComparadorMunicipios";
+import IJSACalculadora from "./components/IJSACalculadora";
 
 const ABAS = [
   { id: "pegada", label: "Pegada individual", Componente: PegadaCalculadora },
   { id: "sequestro", label: "Sequestro por município", Componente: SequestroCalculadora },
   { id: "comparador", label: "Comparador de municípios", Componente: ComparadorMunicipios },
+  { id: "ijsa", label: "Justiça Socioambiental (IJSA)", Componente: IJSACalculadora },
 ];
 
 export default function App() {

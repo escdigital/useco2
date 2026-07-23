@@ -1,0 +1,37 @@
+{
+  "fonte": "Protocolo IJSA-BRB — Financiamento de Restauração, Bioeconomia e Justiça Socioambiental (Apresentação técnica e proposta de estudo à ONU). Isabelle Machado Serrano Araújo Gomes Gayoso — Projeto IJSA / USECO₂ / Mesa de Acordos.",
+  "formula": "IJSA = RSG / VSA",
+  "descricao": "Quanto menor o IJSA, maior a dívida socioambiental acumulada: menor retorno socioeconômico ao guardião (RSG) em relação ao valor dos serviços ambientais (VSA) que o território gera.",
+  "status_metodologico": "Protocolo em fase de proposta de estudo à ONU, ainda pendente de validação metodológica (fórmula, pesos e sensibilidade). Esta calculadora é um simulador para testar a fórmula e os limiares propostos - não uma medição oficial de dívida socioambiental de nenhum território.",
+  "elegibilidade": {
+    "cobertura_vegetal_nativa_minima_pct": 40,
+    "car_ativo_exigido": true,
+    "ijsa_maximo": 0.4
+  },
+  "dimensoes_rsg": [
+    { "id": "psa_direto", "label": "PSA direto", "descricao": "Pagamento por serviços ambientais efetivamente recebido pelo guardião." },
+    { "id": "renda_produtiva", "label": "Renda produtiva", "descricao": "Renda gerada por atividades produtivas sustentáveis no território." },
+    { "id": "seguranca_alimentar", "label": "Segurança alimentar", "descricao": "Acesso a alimentação adequada e estável para as famílias guardiãs." },
+    { "id": "agua_infraestrutura", "label": "Água e infraestrutura", "descricao": "Acesso a água, saneamento e infraestrutura produtiva básica." },
+    { "id": "regularizacao", "label": "Regularização", "descricao": "Situação fundiária regularizada (REURB, titulação, CAR validado)." },
+    { "id": "capacitacao", "label": "Capacitação", "descricao": "Acesso a formação técnica, assistência e fortalecimento institucional." }
+  ],
+  "filas_prioridade": [
+    { "id": 1, "faixa_min": 0, "faixa_max": 0.05, "nome": "Emergência", "acao": "Pagamento imediato + gestão emergencial", "cor": "#b23b3b" },
+    { "id": 2, "faixa_min": 0.05, "faixa_max": 0.15, "nome": "Dívida acumulada", "acao": "PSA direto + renegociação + apoio produtivo", "cor": "#c98a1e" },
+    { "id": 3, "faixa_min": 0.15, "faixa_max": 0.3, "nome": "Transição", "acao": "Fortalecimento institucional + certificação", "cor": "#1e5f8a" },
+    { "id": 4, "faixa_min": 0.3, "faixa_max": 0.4, "nome": "Manutenção", "acao": "Escalar o que funciona + inovação", "cor": "#1e7a4a" }
+  ],
+  "verificacao_anual": {
+    "ano_0": "Linha de base",
+    "ano_1_2": "Execução e ajustes",
+    "ano_3": "Crescimento mínimo esperado do IJSA: +0,10",
+    "ano_5": "Bônus se crescimento do IJSA: +0,20",
+    "regra": "Se o IJSA não aumentar: revisão obrigatória de alocação, execução, causalidade, salvaguardas e destinação direta aos guardiões."
+  },
+  "rastreabilidade_financeira": {
+    "guardiao_direto_pct": 60,
+    "gestao_suporte_pct": 40,
+    "descricao_gestao": "Gestão, infraestrutura, capacitação, monitoramento e auditoria."
+  }
+}
