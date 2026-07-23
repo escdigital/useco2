@@ -1,0 +1,19 @@
+{
+  "fonte": "Manual Operacional — Livro-Razão Territorial (LRT). Projeto USECO₂ | REURB-Verde | Santa Terezinha-PB. Modelo de plano de contas: LRT_Modelo_USECO2.xlsx.",
+  "contas": [
+    { "codigo": "1.1", "descricao": "Ativos Fundiários", "tipo": "Ativo", "categoria": "Fundos" },
+    { "codigo": "1.2", "descricao": "Ativos Ambientais", "tipo": "Ativo", "categoria": "Carbono/PSA" },
+    { "codigo": "2.1", "descricao": "Passivos Ambientais", "tipo": "Passivo", "categoria": "Regularização" },
+    { "codigo": "3.1", "descricao": "Receitas PSA", "tipo": "Receita", "categoria": "Serviços Ambientais" }
+  ],
+  "fluxo_implantacao": [
+    { "semana": 1, "titulo": "Cadastro dos polígonos e documentos fundiários" },
+    { "semana": 2, "titulo": "Vinculação MRV e PSA" },
+    { "semana": 3, "titulo": "Validação documental e auditoria local" },
+    { "semana": 4, "titulo": "Emissão do primeiro balancete territorial" }
+  ],
+  "governanca": {
+    "validadores_exigidos": ["Gestor fundiário", "Auditor ambiental", "Financeiro"],
+    "regra": "Cada lançamento é validado por gestor fundiário, auditor ambiental e financeiro."
+  }
+}

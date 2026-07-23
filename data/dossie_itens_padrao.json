@@ -1,0 +1,25 @@
+{
+  "fonte": "Dossiê Territorial — Modelo USECO₂ (área-piloto Fazenda Urtiga, Santa Terezinha/PB), ampliado com as fontes oficiais listadas no SAER USECO₂ — Manual Técnico Consolidado.",
+  "itens_padrao": [
+    { "id": "matricula", "nome": "Matrícula / Posse", "fonte_referencia": "Cartório de Registro de Imóveis" },
+    { "id": "car", "nome": "CAR / ADA / Mapas", "fonte_referencia": "SICAR / IBAMA" },
+    { "id": "contrato_psa", "nome": "Contrato PSA", "fonte_referencia": "Instrumento particular ou público, PSA" },
+    { "id": "laudo_mrv", "nome": "Laudo MRV", "fonte_referencia": "Responsável técnico / auditoria independente" },
+    { "id": "licenca_ambiental", "nome": "Licença ambiental (se aplicável)", "fonte_referencia": "Órgão ambiental estadual / IBAMA" },
+    { "id": "historico_fundiario", "nome": "Histórico fundiário", "fonte_referencia": "INCRA / SIGEF / SNCI" }
+  ],
+  "status_possiveis": ["OK", "Pendente", "Em elaboração", "Não se aplica"],
+  "exemplo": {
+    "territorio": "Fazenda Urtiga",
+    "municipio": "Santa Terezinha",
+    "uf": "PB",
+    "status": {
+      "matricula": "OK",
+      "car": "OK",
+      "contrato_psa": "Pendente",
+      "laudo_mrv": "Em elaboração",
+      "licenca_ambiental": "Não se aplica",
+      "historico_fundiario": "Pendente"
+    }
+  }
+}
